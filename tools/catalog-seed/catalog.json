@@ -1,0 +1,19 @@
+[
+  {"category":"Electronics","name":"Studio Wireless Over-Ear Headphones","price":89.00,"notes":"Comfortable over-ear headphones with cushioned ear cups and wireless listening for work or travel.","photo":"white-cordless-headphone-3394666"},
+  {"category":"Electronics","name":"Pulse Smart Watch","price":119.00,"notes":"A clean, everyday smart watch for activity tracking, notifications and quick glances at your schedule.","photo":"minimalist-white-smartwatch-on-light-background-31406900"},
+  {"category":"Electronics","name":"Portable Bluetooth Speaker","price":49.00,"notes":"Compact wireless speaker designed for easy listening at home or on the move.","photo":"photo-of-white-portable-bluetooth-speaker-1034653"},
+  {"category":"Electronics","name":"Compact Mechanical Keyboard","price":79.00,"notes":"A compact mechanical keyboard with tactile keys and a desk-friendly layout.","photo":"custom-mechanical-keyboard-24449067"},
+  {"category":"Electronics","name":"Ergonomic Wireless Mouse","price":34.00,"notes":"A comfortable wireless mouse with a smooth scroll wheel for everyday computer work.","photo":"modern-wireless-computer-mouse-on-table-7172694"},
+  {"category":"Fashion","name":"Classic White Sneakers","price":74.00,"notes":"Versatile white low-top sneakers with a clean silhouette for everyday outfits.","photo":"pair-of-white-sneakers-on-white-background-1461048"},
+  {"category":"Fashion","name":"Essential Cotton T-Shirt","price":24.00,"notes":"A simple white crew-neck tee with a relaxed fit and soft cotton feel.","photo":"a-basic-white-t-shirt-18186106"},
+  {"category":"Fashion","name":"Premium Everyday Hoodie","price":58.00,"notes":"A casual pullover hoodie with a roomy fit and soft fabric for layering.","photo":"hoodie-sweaters-hanged-on-a-clothes-rack-9594679"},
+  {"category":"Fashion","name":"Everyday City Backpack","price":69.00,"notes":"A streamlined leather backpack for commuting, errands and daily essentials.","photo":"a-black-leather-backpack-on-the-white-table-15246346"},
+  {"category":"Home & Living","name":"Modern Adjustable Desk Lamp","price":45.00,"notes":"A modern desk lamp with a focused shade, suited to reading and workspace lighting.","photo":"black-desk-lamp-on-white-wall-8263858"},
+  {"category":"Home & Living","name":"Minimal Ceramic Coffee Mug","price":18.00,"notes":"A simple ceramic mug with a neutral finish for coffee, tea and everyday use.","photo":"close-up-photo-of-cup-1809127"},
+  {"category":"Home & Living","name":"Minimalist Wall Clock","price":32.00,"notes":"A clean wall clock with an understated face that complements modern interiors.","photo":"minimalist-clock-on-a-wall-19801745"},
+  {"category":"Home & Living","name":"Desktop Stationery Organizer","price":27.00,"notes":"A wooden desktop organizer with a pen compartment and a small clock for a tidy workspace.","photo":"elegant-wooden-desk-organizer-with-clock-31512989"},
+  {"category":"Accessories","name":"Classic Leather Wallet","price":39.00,"notes":"A compact brown leather wallet for carrying cards and folded notes.","photo":"top-view-of-leather-wallets-28086457"},
+  {"category":"Accessories","name":"Classic Black Sunglasses","price":36.00,"notes":"Black-frame sunglasses with a timeless shape for everyday outdoor wear.","photo":"classic-black-sunglasses-isolated-on-white-background-40474284"},
+  {"category":"Accessories","name":"Steel Travel Water Bottle","price":29.00,"notes":"A reusable stainless steel bottle with a streamlined finish for daily hydration.","photo":"sleek-stainless-steel-water-bottle-in-modern-design-31442418"},
+  {"category":"Accessories","name":"Everyday Analog Watch","price":64.00,"notes":"A classic analog wristwatch with a brown strap and an understated dial.","photo":"an-analog-wristwatch-with-brown-leather-strap-6349111"}
+]

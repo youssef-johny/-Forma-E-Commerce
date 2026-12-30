@@ -1,0 +1,65 @@
+# .NET build and IDE output
+**/bin/
+**/obj/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+TestResults/
+coverage/
+
+# JavaScript build and package output
+**/node_modules/
+**/dist/
+**/.vite/
+**/.pnpm-store/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Local settings and environment files
+**/appsettings*.json
+!**/appsettings.example.json
+.env
+.env.*
+!.env.example
+*.local
+*.http
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local databases, logs and temporary files
+*.mdf
+*.ldf
+*.sdf
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.tmp
+*.bak
+*.backup
+*.zip
+*.7z
+*.rar
+*.cache
+*.tsbuildinfo
+.migration-check/
+*.seed.lock
+tools/catalog-seed/.seed.lock
+
+# Local backup folder
+/New folder/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Package-manager local configuration
+.npmrc
